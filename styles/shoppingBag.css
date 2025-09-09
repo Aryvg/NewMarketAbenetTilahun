@@ -1,0 +1,234 @@
+body{
+  padding-top:80px;
+  padding-left:170px;
+  padding-right:60px;
+  padding-bottom:70px;
+}
+.left-sections{
+  width:200px;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  column-gap:20px;
+}
+
+.right-sections{
+  width:400px;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:space-between;
+  margin-right:50px;
+}
+.right-sections div{
+  margin-top:5px;
+  text-decoration: none;
+  color:white;
+  font-size:17px;
+  position:relative;
+}
+.right-sections div::after{
+  background:rgb(0, 162, 255);
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:100%;
+  height:3px;
+  content:'';
+  transition:0.5s;
+  transform:scaleX(0);
+}
+.right-sections div:hover::after{
+  transform:scaleX(1);
+}
+
+.middle-section{
+  width:600px;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+}
+.middle-sections{
+  width:100%;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+}
+.searching-image{
+  height:20px;
+  margin-top:2px;
+  margin-left:2px;
+}
+.searching-input{
+  flex:1;
+  padding:5px 5px 5px 10px;
+  height:20px;
+  border-right:none;
+  border-radius:10px;
+  border:1px solid rgb(230, 223, 223);
+}
+.searching-input:focus{
+  outline:none;
+  border:none;
+}
+.searching-button{
+  border-radius:10px;
+  border:none;
+  height:39px;
+  width:70px;
+  margin-left:-30px;
+  background-color:rgb(9, 105, 196);
+}
+.searching-buttons{
+  border-radius:10px;
+  border:none;
+  height:39px;
+  width:70px;
+  margin-left:0;
+  margin-top:10px;
+  background-color:rgb(9, 105, 196);
+  display:none;
+}
+.searching-button:hover, .searching-buttons:hover{
+  background-color:rgb(9, 57, 102);
+}
+.searching-button:active, .searching-buttons:active{
+  background-color:rgb(20, 101, 177);
+}
+.header1{
+  display:flex;
+  flex-direction:row;
+  column-gap:20px;
+  height:60px;;
+  position:fixed;
+  top:0;
+  right:0;
+  left:0;
+  justify-content:space-between;
+  background-color:rgb(85, 10, 62);
+  z-index:100;
+  visibility:hidden;
+}
+.sidebars{
+  background-color:rgb(241, 241, 241);  
+  position:fixed;
+  left:0px;
+  top:60px;
+  width:150px;
+  display:flex;
+  flex-direction:column;
+  box-shadow:10px 10px 10px rgba(201, 199, 199, 0.8);
+  z-index:0;
+  bottom:0;
+  overflow:auto;
+  border-top:none;
+}
+.sidebar{
+  margin-bottom:100px;
+}
+
+.sidebar-link:hover{
+  background-color:rgb(177, 177, 177);
+  margin-left:0px;
+}
+
+.sidebar-link{
+   display:flex;
+   flex-direction:column;
+   align-items:center;
+   row-gap:10px;
+   padding:60px 30px 20px 20px;
+   text-decoration:none;
+   color:black;
+   position:relative;
+   
+}
+.sidebar-link div{
+  font-weight:bold;
+  color:rgb(66, 6, 6);
+  text-align:center;
+  margin-bottom:40px;
+}
+.sidebar-link span{
+  background-color:green;
+  color:white;
+  padding:4px 10px;
+  border-radius:30px;
+  position:absolute;
+  top:40px;
+  margin-left:10px;
+}
+.sidebar-link img{
+  height:40px;
+}
+
+.product-main{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  column-gap:60px;
+  row-gap:20px;
+}
+.product-image{
+  border:1px solid rgb(219, 219, 219);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  width:100%;
+  padding:20px;
+}
+.product-add{
+  border:1px solid rgb(219, 219, 219);
+  width:100%;
+  height:160px;
+  padding:20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  row-gap:8px;
+  justify-content:space-between;
+  border-top:none;
+  background-color:rgb(230, 230, 230);
+}
+.image-container{
+  height:190px;
+  width:190px;
+}
+.image-container img{
+  height:100%;
+  width:100%;
+}
+.product-name{
+  color:rgb(0, 119, 128);
+  font-size:17px;
+  text-align:center;
+  font-weight:bold;
+}
+.product-price{
+  color:rgb(182, 108, 11);
+  font-weight:bold;
+}
+.select{
+  width:100%;
+  padding:10px;
+  border:none;
+  background-color:rgb(31, 31, 68);
+  color:white;
+  border-radius:20px;
+}
+.selectLink{
+  width:100%;
+}
+.selects{
+  width:100%;
+  padding:10px;
+  border:none;
+  background-color:rgb(18, 161, 90);
+  color:white;
+  border-radius:20px;
+}
+.select:hover,.selects:hover{
+  opacity:0.9;
+}
+.select:active, .selects:active{
+  opacity:0.7;
+}

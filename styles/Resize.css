@@ -1,0 +1,265 @@
+
+@media (max-width:1167px){
+  .below-selected{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    column-gap:70px;
+    row-gap:10px;
+    margin-right:60px;
+  }
+}
+@media (max-width:1016px){
+  .product-cart-detail{
+    border:1px solid rgb(219, 219, 219);
+    border-left:none;
+    padding:20px;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    row-gap:20px;
+    align-items:start;
+    margin-right:20px;
+  }
+  
+}
+@media (max-width:1104px){
+  .product-main{
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+@media (max-width:892px){
+  .sign-up-form{
+    display:flex;
+    flex-direction:column;
+    row-gap:30px;
+  }
+}
+@media (max-width:860px){
+ 
+}
+@media (max-width:858px){
+  .below-selected{
+    display:grid;
+    grid-template-columns:1fr;
+    column-gap:70px;
+    row-gap:10px;
+    margin-right:60px;
+  }
+}
+/*@media (max-width:846px){
+  .pick-container{
+    height:100px;
+    width:100px;
+    margin-left:15%;
+  }
+}*/
+
+
+@media (max-width:804px){
+  .product-main{
+    grid-template-columns:1fr;
+  }
+}
+
+
+/*@media (max-width:720px){
+  .pick-container{
+    height:100px;
+    width:100px;
+    margin-left:5%;
+  }
+}*/
+@media (max-width:661px){
+  .below-selected{
+    display:grid;
+    grid-template-columns:1fr;
+    column-gap:70px;
+    row-gap:10px;
+  }
+  .product-cart-main{
+    display:flex;
+    flex-direction:row;
+    margin-right:60px;
+  }
+  .product-cart-detail{
+    border:1px solid rgb(219, 219, 219);
+    border-left:block;
+    border-top:none;
+    padding:20px;
+    width:99.8%;
+    display:flex;
+    flex-direction:column;
+    row-gap:20px;
+    align-items:start;
+    margin-right:20px;
+  }
+}
+/*@media (max-width:655px) and (min-width:500px){
+  .image-selection{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    row-gap:40px;
+  }
+  .chosen{
+    
+  }
+  /*.pick-container{
+    height:100px;
+    width:100px;
+    margin-left:20%;
+  }
+}*/
+@media (max-width:669px){
+  .middle-section{
+    display:none;
+  }
+  .searching-buttons{
+    display:block;
+  }
+}
+@media(max-width:661px){
+  .product-cart-main{
+    display:flex;
+    flex-direction:column;
+  }
+  .product-image{
+    width:99.8%;
+  }
+}
+@media (max-width:610px){
+  .belowd{
+    border:1px solid rgb(214, 214, 214);
+    /*width:400px;*/
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    row-gap:20px;
+    border-top:none;
+  align-items:center;
+  justify-content:center;
+}
+.dd{
+  display:flex;
+  flex-direction:column;
+  row-gap:10px;
+  margin-left:0px;
+  display:none;
+}
+.check-down{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:center;
+}
+}
+@media (max-width:524px){
+  .check-header div{
+   
+    font-size:14px;
+    
+}
+}
+@media (max-width:685px){
+  .image-selection{
+    display:flex;
+    flex-direction:column;
+    row-gap:50px;
+    text-align:left;
+  }
+  .log-cons{
+    max-height:200%;
+  }
+ 
+  /*.pick-container{
+    height:100px;
+    width:100px;
+    margin-left:35%;
+}*/
+}
+
+@media (max-width:530px){
+  .remenants{
+    border:1px solid rgb(197, 197, 197);
+    padding:20px;
+    width:88%;
+    margin-top:25px;
+  }
+}
+@media (max-width:422px){
+  .remenants{
+    border:1px solid rgb(197, 197, 197);
+    padding:20px;
+    width:80%;
+    margin-top:25px;
+  }
+}
+@media (max-width:396px){
+  .remenants{
+    border:1px solid rgb(197, 197, 197);
+    padding:20px;
+    width:70%;
+    margin-top:25px;
+  }
+}
+
+@media(max-width:500px){
+  .payment-summary{
+    display:flex;
+    flex-direction:column;
+    align-items:start;
+    row-gap:20px;
+  }
+  .table{
+    width:80%;
+  }
+  .see{
+    margin:0 auto;
+  }
+  .ins{
+    width:100%;
+    margin:0 auto;
+  }
+}
+@media (max-width:497px){
+  .described{
+    margin-left:50px;
+    margin-right:50px;
+  }
+}
+@media (max-width:462px){
+ .right-sections{
+  margin-right:10px;
+ }
+ .left-sections{
+  margin-left:-20px;
+ }
+}
+@media (max-width:460px){
+  .sidebars{
+    width:100px;
+  }
+  .sidebar-link{
+    margin-right:0;
+  }
+  .buttoned{
+    flex-direction:column;
+    row-gap:20px;
+  }
+  .add-to-cart{
+    width:115px;
+  }
+  body{
+    padding-left:120px;
+  }
+}
+@media (max-width:419px){
+  .kf{
+    display:block;
+  }
+}
+@media (max-width:425px){
+  .check-header div{
+    font-size:12px;
+}
+}

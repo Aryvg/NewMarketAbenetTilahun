@@ -1,0 +1,245 @@
+body{
+  padding-top:80px;
+  padding-left:170px;
+  padding-right:0px;
+  padding-bottom:80px;
+}
+.product-cart-main{
+  display:flex;
+  flex-direction:row;
+}
+.product-classed{
+  display:flex;
+  flex-direction:column;
+  row-gap:10px;
+}
+.buttoned{
+  display:flex;
+  flex-direction:row;
+  column-gap:20px;
+}
+.product-cart-detail{
+  border:1px solid rgb(219, 219, 219);
+  background-color:rgb(230, 230, 230);
+  border-left:none;
+  padding:20px;
+  width:100%;
+  display:flex;
+  flex-direction:row;
+  column-gap:60px;
+  align-items:center;
+  margin-right:20px;
+}
+.rating{
+  display:flex;
+  flex-direction:row;
+  column-gap:5px;
+  align-items:center;
+}
+.product-image{
+  border:1px solid rgb(219, 219, 219);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  width:40%;
+  padding:20px;
+}
+.image-container{
+  height:150px;
+  width:150px;
+  margin-top:10px;
+}
+.product-namess{
+  color:rgb(0, 119, 128);
+  font-size:17px;
+  font-weight:bold;
+  text-align:center;
+}
+.product-names{
+  color:rgb(0, 119, 128);
+  font-size:17px;
+  font-weight:bold;
+  text-align:left;
+}
+
+.product-prices{
+  color:rgb(182, 108, 11);
+  font-weight:bold;
+  text-align:left;
+}
+.rating img{
+  height:20px;
+}
+.rating div{
+  margin-top:3px;
+  font-size:17px;
+  color:rgb(8, 99, 99);
+  font-weight:bold;
+}
+.quantity div{
+   font-size:17px;
+  color:rgb(56, 5, 5);
+  font-weight:bold;
+}
+select{
+  padding:5px 5px;
+  border:none;
+  background-color:rgb(0, 70, 128);
+  width:100%;
+  color:white;
+  border-radius:10px;
+}
+
+.add-to-cart{
+  padding:10px;
+  margin-top:10px;
+  border:none;
+  border-radius:5px;
+  color:white;
+  background-color:rgb(128, 0, 32);
+  
+}
+.add-to-cart:hover, .done:hover, .reduce-quantity:hover, .reduce-quantitys:hover{
+  opacity:0.9;
+}
+.add-to-cart:active, .done:active, .reduce-quantity:active, .reduce-quantitys:active{
+  opacity:0.8;
+}
+.reduce-quantity{
+  padding:10px;
+  border:none;
+  border-radius:5px;
+  color:white;
+  background-color:rgb(0, 2, 128);
+  white-space:nowrap;
+}
+.reduce-quantitys{
+  padding:10px;
+  border:none;
+  border-radius:5px;
+  color:white;
+  background-color:rgb(128, 0, 100);
+  white-space:nowrap;
+  
+}
+.quantity{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  column-gap:10px;
+}
+.add{
+  display:flex;
+  flex-direction:row;
+  column-gap:20px;
+}
+.below-selected{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  column-gap:70px;
+  row-gap:10px;
+  margin-right:60px;
+}
+.remenants{
+  border:1px solid rgb(197, 197, 197);
+  padding:20px;
+  width:100%;
+  margin-top:25px;
+}
+.remaining-product{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items:center;
+  height:300px;
+}
+.remaining-image-container img{
+  height:100px;
+}
+.choose{
+  width:100%;
+  height:100%;
+  overflow:auto;
+  background-color:rgba(23,45,34,0.7);
+  position:fixed;
+  top:60px;
+  left:0;
+  z-index:1000;
+  display:none;
+}
+.pick-container{
+  height:100px;
+  width:100px;
+  margin:0 auto;/*centers an image*/
+  /*margin-left:30px*/
+ 
+}
+.pick-container img{
+  height:100%;
+  width:100%;
+}
+.diff{
+  margin-top:20px;
+}
+.chosen{
+  display:flex;
+  flex-direction:column;
+  row-gap:40px;
+  margin:auto;
+  max-width:900px;
+}
+.image-selection{
+  display:flex;
+  flex-direction:row;
+  column-gap:50px;
+}
+.product-one{
+  display:flex;
+  flex-direction:column;
+  height:250px;
+  justify-content:space-between;
+  text-align:center;
+  border:1px solid rgb(207, 207, 207);
+  border-radius:10px;
+  padding:20px;
+}
+.picked-name{
+  color:rgb(0, 92, 128);
+  font-size:17px;
+  font-weight:bold;
+}
+.pick{
+  background-color:white;
+  border:1px solid rgb(177, 177, 177);
+  color:black;
+  padding:10px;
+  border-radius:10px;
+}
+.pick:hover{
+  background-color:grey;
+  color:white;
+}
+.pick.active{
+  background-color:rgb(10, 75, 83);
+  border:none;
+  color:white;
+}
+.log-cons{
+  background-color:white;
+  width:80%;
+  max-height:100%;
+  margin:5% auto 15% auto;
+  padding:30px;
+  border-radius:20px;
+}
+.pd{
+  font-weight:bold;
+  font-size:17px;
+}
+.done{
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  background-color:rgb(55, 9, 99);
+  color:white;
+}
